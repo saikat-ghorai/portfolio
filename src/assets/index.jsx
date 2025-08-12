@@ -1,0 +1,1 @@
+export { default as logo } from './Light_logo.png'
