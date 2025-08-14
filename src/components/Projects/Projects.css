@@ -1,0 +1,17 @@
+#projects .project__container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+@media (max-width: 900px) {
+    #projects .project__container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    #projects .project__container {
+        grid-template-columns: 100%;
+    }
+}

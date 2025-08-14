@@ -1,8 +1,8 @@
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
 
 :root {
-  --color-primary: #2563eb;
-  --color-primary-rgb: 37, 99, 235;
+  --color-primary: #9dc98e;
+  --color-primary-rgb: 33, 35, 39;
   --color-dark: rgba(28, 20, 5, 0.773);
   --color-text: #fff;
   --color-muted: #9fa5a5;
@@ -13,7 +13,10 @@
   --color-white: #ffffff;
   --color-ui-1: #0F3834;
   --color-ui-2: #164A41;
+  --color-ui-3: #4D774E;
+  --color-ui-4: #9DC88D;
   --color-ui-2-rgb: 33, 33, 33;
+  --color-ui-3-rgb: 77, 119, 78;
   --transition: all 0.4s ease-in-out;
   --gray-border: solid 0.5px lightgray;
   --border-radius-3: 1.2rem;
@@ -201,8 +204,8 @@ img {
 
 .g-text {
   background: linear-gradient(to right,
-      var(--color-primary) 0%,
-      var(--color-white) 100%);
+      var(--color-ui-3) 0%,
+      var(--color-ui-4) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;

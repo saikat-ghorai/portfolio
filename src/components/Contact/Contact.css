@@ -1,0 +1,108 @@
+#contact{
+    overflow: hidden;
+}
+#contact .section__wrapper{
+    padding: 0;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+}
+#contact .contact__group{
+    padding: 50px 30px;
+    display: grid;
+    grid-template-columns: 500px auto;
+    gap: 20px;
+    border-radius: var(--border-radius-3);
+    /* box-shadow: var(--card-primary-shadow); */
+}
+#contact .title{
+    color: var(--color-primary);
+}
+#contact .title,
+#contact .title .shine{
+    font-size: 2rem;
+    font-weight: 900;
+}
+#contact .contact__options{
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    margin: 50px 0;
+}
+#contact form{
+    padding: 40px;
+    border-radius: var(--border-radius-3);
+    background: var(--color-ui-2);
+    box-shadow: var(--card-primary-shadow);
+}
+input, textarea{
+    width: 100%;
+    padding: 1rem 1.5rem;
+    margin: 1rem 0;
+    font-size: 1rem;
+    color: var(--color-text);
+    border-radius: var(--border-radius-3);
+    background: var(--color-ui-1);
+    border: solid 2px transparent;
+    resize: none;
+}
+input:focus,
+textarea:focus{
+    border-color: var(--color-primary);
+}
+#contact .submit__btn{
+    font-size: 20px;
+    background: var(--color-ui-3);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: var(--transition);
+    cursor: pointer;
+    margin: auto;
+    width: 100%;
+}
+#contact .submit__btn span{
+    display: block;
+    margin-right: 0.4rem;
+    transition: var(--transition);
+}
+#contact .submit__btn svg{
+    display: block;
+    transform-origin: center center;
+    transition: transform 0.3s ease-in-out;
+}
+#contact .submit__btn:hover{
+    background: var(--color-ui-4);
+    color: var(--color-ui-2);
+}
+/* #contact .submit__btn:hover .icon{
+    animation: fly 0.6s ease-in-out infinite alternate;
+}
+@keyframes fly{
+    from{
+        transform: translateY(01.1rem);
+    }
+    to{
+        transform: translateY(-0.5rem);
+    }
+}
+#contact .submit__btn:hover svg{
+    transform: translateX(1.2rem) rotate();
+} */
+
+@media (max-width: 800px){
+    #contact .contact__group{
+        grid-template-columns: 100%;
+        gap: 2rem;
+    }
+}
+@media (max-width: 600px){
+    #contact .contact__group{
+        padding: 80px 10px;
+    }
+    #contact form{
+        padding: 20px;
+    }
+    #contact .contact__content{
+        flex-direction: column;
+    }
+}
